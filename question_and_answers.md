@@ -10,7 +10,7 @@
 **1.**  List the total number of reported crimes between 2018 and 2023?
 
 ````sql
-select column_name, data_type from `target_dataset.INFORMATION_SCHEMA.COLUMNS`
+select column_name, data_type, run_time from `target_dataset.INFORMATION_SCHEMA.COLUMNS`
 where table_name = 'customers'
 
 ````
